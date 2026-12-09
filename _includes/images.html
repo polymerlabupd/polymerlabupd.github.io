@@ -1,0 +1,6 @@
+{% assign pictures = site.data.images | where: 'group', include.group %}
+<div class="pictures pictures-{{ include.group }}">
+{% for picture in pictures %}
+  <div>{% include picture.html picture=picture %}</div>
+{% endfor %}
+</div>

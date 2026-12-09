@@ -1,0 +1,9 @@
+{% assign image_path = '/assets/images/' | append: include.picture.file %}
+{% assign local_image = site.static_files | where: 'path', image_path | first %}
+{% if include.picture.link %}<a href="{{ include.picture.link | escape }}">{% endif %}
+{% if local_image %}
+<img src="{{ image_path | relative_url }}" alt="{{ include.picture.alt | escape }}">
+{% else %}
+<span class="missing-image">{{ include.picture.alt | escape }} — image unavailable</span>
+{% endif %}
+{% if include.picture.link %}</a>{% endif %}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} · {{ site.title | escape }}</title>
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap identity">
+      <a class="logo" href="{{ '/' | relative_url }}" aria-label="Home"><img src="{{ '/assets/images/dmmme_logo2.png' | relative_url }}" alt="Department of Mining, Metallurgical and Materials Engineering" width="180" height="140"></a>
+      <div>
+        <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+        <p class="position">{{ site.position | escape }}</p>
+        <p class="affiliation">{{ site.lab | escape }}<br>{{ site.department | escape }}</p>
+      </div>
+    </div>
+  </header>
+  <nav class="menu" aria-label="Main navigation">
+    <ul class="wrap">
+      {% assign tabs = site.pages | where_exp: "item", "item.nav_order != nil" | sort: "nav_order" %}
+      {% for tab in tabs %}
+      <li><a href="{{ tab.url | relative_url }}"{% if tab.url == page.url %} aria-current="page"{% elsif tab.title == page.section %} aria-current="location"{% endif %}>{{ tab.title | escape }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+  <main id="content" class="wrap" tabindex="-1">
+    <article class="page-{{ page.section | default: page.title | slugify }}">
+      {% if page.section == 'Classes' %}<p class="breadcrumb"><a href="{{ '/classes/' | relative_url }}">Classes</a></p>{% endif %}
+      <h1{% if page.title == 'Home' %} class="visually-hidden"{% endif %}>{{ page.heading | default: page.title | escape }}</h1>
+      {{ content }}
+    </article>
+  </main>
+  <footer>
+    <div class="wrap">
+      {% if site.github.repository_url %}<a href="{{ site.github.repository_url }}/edit/main/docs/{{ page.path | escape }}">Edit this page</a>{% endif %}
+    </div>
+  </footer>
+</body>
+</html>

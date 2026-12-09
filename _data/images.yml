@@ -1,0 +1,42 @@
+- group: home
+  file: dianne3c_0.png
+  alt: ACS 2025
+- group: home
+  file: ijhe01_0_0.png
+  alt: ACS Applied Energy Materials
+- group: home
+  file: acs_appl_poly_mater_0.png
+  alt: ACS Applied Polymer Materials
+- group: home
+  file: pccp01.png
+  alt: "Physical Chemistry Chemical Physics paper on Bi(III) substitution in hydroxyapatite using first principles simulations"
+- group: home
+  file: ijhe01.png
+  alt: Publication slide 5
+- group: profile
+  file: scopus.svg
+  alt: Scopus
+  link: https://www.scopus.com/authid/detail.uri?authorId=56297561600
+- group: profile
+  file: orcid.svg
+  alt: ORCID
+  link: https://orcid.org/0000-0002-8336-9625
+- group: profile
+  file: google-scholar.svg
+  alt: Google Scholar
+  link: https://scholar.google.com/citations?user=1PARDwQAAAAJ&hl=en
+- group: network
+  file: collaborations.png
+  alt: Collaborations
+- group: members
+  file: graduate_students.png
+  alt: Graduate students
+- group: members
+  file: profile.png
+  alt: Graduate students, second roster
+- group: members
+  file: alumni.png
+  alt: Alumni
+- group: contact
+  file: contact_info.png
+  alt: Contact details
