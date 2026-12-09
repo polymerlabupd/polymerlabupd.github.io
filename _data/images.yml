@@ -35,9 +35,9 @@
 - group: members
   file: graduate_students.png
   alt: Graduate students. Jose Mari Angelo Abeleda Jr., MS EgyE. Angelo Jacob Samaniego and Steven Joseph Peabody, MS MSE.
-- group: members
-  file: alumni.png
-  alt: Alumni
+# - group: members
+#   file: alumni.png
+#   alt: Alumni
 - group: contact
   file: contact_info.png
   alt: "Poly(MER) Lab, DMMME Building, Velasquez Street, UP Diliman Campus, Quezon City, Philippines 1101. Telephone +63 2 8981 8500 local 3163. Email rdvespiritu@up.edu.ph or polymerlab.upd@gmail.com."
