@@ -2,9 +2,11 @@
 layout: default
 title: Publications
 nav_order: 6
-permalink: /publication/
+permalink: /publications/
 paper_links: true
 ---
+
+R. Rahman, R. Balamurugan, W. Shih, **R. Espiritu**, L. Jheng, W. Yan and C. Chen. Influence of catalyst-to-ionomer ratio and solvent composition on the microstructure and electrochemical performance of catalyst-coated-substrate for anion exchange membrane water electrolysis. ***Materials Science & Engineering B*** 337, 120068, 2027. DOI: [10.1016/j.mseb.2026.120068](https://doi.org/10.1016/j.mseb.2026.120068)
 
 K. P. Laureano, M. J. Aguila, C. Xu, A. M. A. Mahmoud, K. Miyatake, and **R. Espiritu**. Synthesis of cellulose acetate/cross-linked poly(epichlorohydrin) polymer blend as fuel cell anion exchange membrane. ***ACS Applied Polymer Materials*** 8(1), 107-121, 2026. DOI: [10.1021/acsapm.5c03181](https://doi.org/10.1021/acsapm.5c03181)
 

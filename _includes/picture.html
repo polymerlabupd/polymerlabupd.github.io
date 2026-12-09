@@ -1,6 +1,6 @@
 {% assign image_path = '/assets/images/' | append: include.picture.file %}
 {% assign local_image = site.static_files | where: 'path', image_path | first %}
-{% if include.picture.link %}<a href="{{ include.picture.link | escape }}"{% if include.picture.group == 'home' %} target="_blank" rel="noopener noreferrer"{% endif %}>{% endif %}
+{% if include.picture.link %}<a href="{{ include.picture.link | escape }}" target="_blank" rel="noopener noreferrer">{% endif %}
 {% if local_image %}
 <img src="{{ image_path | relative_url }}" alt="{{ include.picture.alt | escape }}">
 {% else %}
