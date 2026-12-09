@@ -3,7 +3,7 @@
   <legend class="visually-hidden">Publication slides</legend>
   <div class="gallery-grid">
     {% for slide in slides %}
-    <input class="visually-hidden" type="radio" id="slide-{{ forloop.index }}" name="publication-slide"{% if slide.file == 'pccp01.png' %} checked{% endif %}>
+    <input class="visually-hidden" type="radio" id="slide-{{ forloop.index }}" name="publication-slide"{% if forloop.first %} checked{% endif %}>
     <label for="slide-{{ forloop.index }}"><span class="visually-hidden">{{ slide.alt | escape }}, slide </span>{{ forloop.index }}</label>
     <figure>{% include picture.html picture=slide %}</figure>
     {% endfor %}

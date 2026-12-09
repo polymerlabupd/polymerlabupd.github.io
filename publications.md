@@ -3,6 +3,7 @@ layout: default
 title: Publications
 nav_order: 6
 permalink: /publication/
+paper_links: true
 ---
 
 K. P. Laureano, M. J. Aguila, C. Xu, A. M. A. Mahmoud, K. Miyatake, and **R. Espiritu**. Synthesis of cellulose acetate/cross-linked poly(epichlorohydrin) polymer blend as fuel cell anion exchange membrane. ***ACS Applied Polymer Materials*** 8(1), 107-121, 2026. DOI: [10.1021/acsapm.5c03181](https://doi.org/10.1021/acsapm.5c03181)

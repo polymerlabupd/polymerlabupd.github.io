@@ -1,18 +1,25 @@
 - group: home
+  file: paper-mseb-120068.png
+  alt: Influence of catalyst-to-ionomer ratio and solvent composition on catalyst-coated substrates for anion exchange membrane water electrolysis
+  link: https://doi.org/10.1016/j.mseb.2026.120068
+- group: home
   file: dianne3c_0.png
-  alt: ACS 2025
+  alt: Synthesis of cellulose acetate and cross-linked poly(epichlorohydrin) blends for fuel cell anion exchange membranes
+  link: https://doi.org/10.1021/acsapm.5c03181
 - group: home
   file: ijhe01_0_0.png
-  alt: ACS Applied Energy Materials
-- group: home
-  file: acs_appl_poly_mater_0.png
-  alt: ACS Applied Polymer Materials
+  alt: Highly efficient Bi–Fe-doped carbon electrocatalyst with ZIF8 structure for alkaline OER water splitting
+  link: https://doi.org/10.1021/acsaem.5c02849
 - group: home
   file: pccp01.png
-  alt: "Physical Chemistry Chemical Physics paper on Bi(III) substitution in hydroxyapatite using first principles simulations"
+  alt: Physical Chemistry Chemical Physics paper on Bi(III) substitution in hydroxyapatite using first principles simulations
+  link: https://doi.org/10.1039/D4CP00864B
+- group: home
+  file: acs_appl_poly_mater_0.png
+  alt: ACS Applied Polymer Materials archive slide
 - group: home
   file: ijhe01.png
-  alt: Publication slide 5
+  alt: Final archived publication slide
 - group: profile
   file: scopus.svg
   alt: Scopus
@@ -27,16 +34,16 @@
   link: https://scholar.google.com/citations?user=1PARDwQAAAAJ&hl=en
 - group: network
   file: collaborations.png
-  alt: Collaborations
+  alt: Collaborators include PCARI, Case Western Reserve University, Tokyo Institute of Technology, UC Merced, the University of Tennessee Knoxville, National Sun Yat-sen University, Academia Sinica, Hefei University of Technology, and the University of Science and Technology of China.
+- group: members
+  file: research-staff.png
+  alt: Research staff. Kristine Clair G. Gasco, Science Research Specialist II. Ric Azhriel G. Pacheco and Lanz Gius O. Villanueva, Science Research Specialists I. Arwin Luangco, Project Assistant.
 - group: members
   file: graduate_students.png
-  alt: Graduate students
-- group: members
-  file: profile.png
-  alt: Graduate students, second roster
+  alt: Graduate students. Jose Mari Angelo Abeleda Jr., MS EgyE. Angelo Jacob Samaniego and Steven Joseph Peabody, MS MSE.
 - group: members
   file: alumni.png
   alt: Alumni
 - group: contact
   file: contact_info.png
-  alt: Contact details
+  alt: "Poly(MER) Lab, DMMME Building, Velasquez Street, UP Diliman Campus, Quezon City, Philippines 1101. Telephone +63 2 8981 8500 local 3163. Email rdvespiritu@up.edu.ph or polymerlab.upd@gmail.com."

@@ -28,9 +28,12 @@
   </nav>
   <main id="content" class="wrap" tabindex="-1">
     <article class="page-{{ page.section | default: page.title | slugify }}">
-      {% if page.section == 'Classes' %}<p class="breadcrumb"><a href="{{ '/classes/' | relative_url }}">Classes</a></p>{% endif %}
       <h1{% if page.title == 'Home' %} class="visually-hidden"{% endif %}>{{ page.heading | default: page.title | escape }}</h1>
-      {{ content }}
+      {% if page.paper_links %}
+        {{ content | replace: '<a href="http', '<a target="_blank" rel="noopener noreferrer" href="http' }}
+      {% else %}
+        {{ content }}
+      {% endif %}
     </article>
   </main>
   <footer>
