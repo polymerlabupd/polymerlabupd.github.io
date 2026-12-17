@@ -30,9 +30,8 @@ College, Laguna
 ## Accredication and Professional Affiliation
 
 **Licensed Chemical Engineer**  
-**Professional Materials Engineer - Materials Engineering Certification Board (MatE CB)**
-
 **Member, Philippine Institute of Chemical Engineers (PIChE)**  
-**Founding Member, Institute of Materials Engineers of the Philippines (IMEP)**
+**Professional Materials Engineer - Materials Engineering Certification Board (MatE CB)**  
+**Founding Member, Institute of Materials Engineers of the Philippines (IMEP)**  
 
 {% include images.html group="profile" %}
