@@ -43,7 +43,7 @@ article img { max-width: 100%; height: auto; }
 .missing-image { color: #555; font-style: italic; }
 .gallery { margin: 0; padding: 0; border: 0; min-width: 0; }
 .gallery-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; }
-.gallery-grid figure { order: -1; flex: 0 0 100%; display: none; margin: 0 0 .3rem; aspect-ratio: 16 / 9; place-items: center; background: white; text-align: center; }
+.gallery-grid figure { order: -1; flex: 0 0 100%; display: none; margin: 0 0 .3rem; aspect-ratio: 16 / 5; place-items: center; background: white; text-align: center; }
 .gallery-grid figure a { display: grid; width: 100%; height: 100%; place-items: center; }
 .gallery-grid figure img { width: 100%; height: 100%; object-fit: contain; display: block; }
 .gallery-grid input:checked + label + figure { display: grid; }
